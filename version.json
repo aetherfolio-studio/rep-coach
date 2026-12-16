@@ -1,6 +1,6 @@
 {
- "code": 6,
- "name": "2.4",
- "notes": "\u2022 Two step trackers: workout steps and other steps, each with its own Pause\n\u2022 Widget shows your total (paused steps not counted)\n\u2022 Steps by hour, pace, distance and calories\n\u2022 Coach nudges you when you sit too long\n\u2022 Fixed Train rows sticking out of the card",
+ "code": 7,
+ "name": "2.5",
+ "notes": "\u2022 Last time's reps, live PR alert and level-up hint while you log sets\n\u2022 Protein tracker (Fuel), weekly muscle map and plateau alert (Progress)\n\u2022 'Too hard today?' easier-move swap (Train)\n\u2022 Weight trend chart (Progress > Body)\n\u2022 Fixed: you can now scroll to the bottom of every screen\n\u2022 Plus 2.4: two step trackers with separate pause",
  "apk": "https://github.com/aetherfolio-studio/rep-coach/raw/main/rep-coach.apk"
 }
