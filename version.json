@@ -1,6 +1,6 @@
 {
- "code": 4,
- "name": "2.2",
- "notes": "\u2022 Steps sync automatically, even with the app closed (widget stays fresh)\n\u2022 Edit today's steps if you walked without your phone\n\u2022 See steps during workouts vs rest of the day\n\u2022 Heads-up 10 min before each workout\n\u2022 'Get ready' checklist before you start\n\u2022 Quick joint warm-up before bursts and strength\n\u2022 Bigger buttons for sweaty hands",
+ "code": 6,
+ "name": "2.4",
+ "notes": "\u2022 Two step trackers: workout steps and other steps, each with its own Pause\n\u2022 Widget shows your total (paused steps not counted)\n\u2022 Steps by hour, pace, distance and calories\n\u2022 Coach nudges you when you sit too long\n\u2022 Fixed Train rows sticking out of the card",
  "apk": "https://github.com/aetherfolio-studio/rep-coach/raw/main/rep-coach.apk"
 }
