@@ -1,6 +1,6 @@
 {
- "code": 7,
- "name": "2.5",
- "notes": "\u2022 Last time's reps, live PR alert and level-up hint while you log sets\n\u2022 Protein tracker (Fuel), weekly muscle map and plateau alert (Progress)\n\u2022 'Too hard today?' easier-move swap (Train)\n\u2022 Weight trend chart (Progress > Body)\n\u2022 Fixed: you can now scroll to the bottom of every screen\n\u2022 Plus 2.4: two step trackers with separate pause",
+ "code": 8,
+ "name": "2.6",
+ "notes": "\u2022 AI coach voice removed everywhere (alarm uses the siren or your own clip)\n\u2022 Includes 2.5: last-time reps, PR alert, protein tracker, muscle map, plateau alert, easier-move swap, weight trend, scroll fix\n\u2022 Two step trackers with separate pause",
  "apk": "https://github.com/aetherfolio-studio/rep-coach/raw/main/rep-coach.apk"
 }
