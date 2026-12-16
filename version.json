@@ -1,6 +1,6 @@
 {
- "code": 3,
- "name": "2.1",
- "notes": "\u2022 Set your own step goal: start, daily increase, max (Progress \u203a Steps)\n\u2022 Step goal now stops growing at a max (was unlimited)\n\u2022 Coach is calm only if you got up on time\n\u2022 Widget coach matches the app",
+ "code": 4,
+ "name": "2.2",
+ "notes": "\u2022 Steps sync automatically, even with the app closed (widget stays fresh)\n\u2022 Edit today's steps if you walked without your phone\n\u2022 See steps during workouts vs rest of the day\n\u2022 Heads-up 10 min before each workout\n\u2022 'Get ready' checklist before you start\n\u2022 Quick joint warm-up before bursts and strength\n\u2022 Bigger buttons for sweaty hands",
  "apk": "https://github.com/aetherfolio-studio/rep-coach/raw/main/rep-coach.apk"
 }
