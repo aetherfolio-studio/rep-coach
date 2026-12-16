@@ -1,0 +1,6 @@
+{
+ "code": 3,
+ "name": "2.1",
+ "notes": "\u2022 Set your own step goal: start, daily increase, max (Progress \u203a Steps)\n\u2022 Step goal now stops growing at a max (was unlimited)\n\u2022 Coach is calm only if you got up on time\n\u2022 Widget coach matches the app",
+ "apk": "https://github.com/aetherfolio-studio/rep-coach/raw/main/rep-coach.apk"
+}
